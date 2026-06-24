@@ -1,0 +1,42 @@
+.slider{
+   width: 100%;
+    height: 50vh;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider img{
+    width: 100%;
+    display: none;
+}
+
+img.displaySlide{
+    display: block;
+}
+
+.slide{
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+}
+
+.prev{
+    left: 10px;
+}
+
+.next{
+    right: 10px;
+}
+
+.slider button{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    background-color: aquamarine;
+    color: #fdf9f9;
+    border:  none;
+    cursor: pointer;
+}

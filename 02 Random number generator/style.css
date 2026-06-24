@@ -1,0 +1,14 @@
+body{
+    font-family: fantasy;
+    text-align: center;
+}
+
+#generate-btn{
+    font-size: 3em;
+    padding: 5px 25px;
+    border-radius: 5px;
+
+}   
+#result{
+    font-size: 3em;
+}

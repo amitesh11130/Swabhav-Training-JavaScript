@@ -1,0 +1,25 @@
+#count{
+    font-size: 10em;
+    display: block;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#btnContainer{
+   text-align: center;
+}
+
+.btn{
+    font-size: 1.5em;
+    padding: 10px 20px;
+    color: white;
+    background-color: #5ca4f1;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+.btn:hover{
+    background-color: #077bf7;
+}
+body{
+    background-color: #cfbebe;
+}
